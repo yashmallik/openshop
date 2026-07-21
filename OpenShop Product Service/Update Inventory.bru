@@ -1,0 +1,27 @@
+meta {
+  name: Update Inventory
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://localhost:8080/api/inventory/increase
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiU0VMTEVSIiwidXNlcklkIjoxLCJzdWIiOiJwcm9kdWN0X3NlbGxlciIsImlhdCI6MTc2Mjk2ODM1OCwiZXhwIjozMTczMzQzMDQ2MDA1NjAwfQ.IHCnV_0Ese2k0XNce0LlyksG0FF8DCWFI1tTamgEOc4
+}
+
+body:json {
+  {
+    "productId":"32c28ee7-b2da-4cd1-bc1b-f22b3eb53dc4",
+    "quantity":"100"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

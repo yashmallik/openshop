@@ -1,0 +1,20 @@
+meta {
+  name: Get All Products
+  type: http
+  seq: 8
+}
+
+get {
+  url: http://localhost:8080/api/products
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiU0VMTEVSIiwidXNlcklkIjoyLCJzdWIiOiJzZWxsZXIxIiwiaWF0IjoxNzYzODc4OTY5LCJleHAiOjMxNzQ5ODIxNDU5ODU2MDB9.YaTj2Or9SCrUsDPa2kRcvsojwrWcymFuzXJYrLXeHkY
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

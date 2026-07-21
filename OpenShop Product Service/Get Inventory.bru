@@ -1,0 +1,27 @@
+meta {
+  name: Get Inventory
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:8080/api/inventory/2fdcf99c-36f8-481c-b4b5-f55caa28995d
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiU0VMTEVSIiwidXNlcklkIjoyLCJzdWIiOiJzZWxsZXIxIiwiaWF0IjoxNzYzODk1ODg0LCJleHAiOjE3NjM4OTc2ODR9.NJBgDdXYCPrO1Si6dgyLeK_h9QG4ehTF7NUP2BDRbqo
+}
+
+body:json {
+  {
+    "productId":"2fdcf99c-36f8-481c-b4b5-f55caa28995d",
+    "quantity":0
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

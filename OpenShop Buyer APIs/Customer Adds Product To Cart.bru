@@ -1,0 +1,27 @@
+meta {
+  name: Customer Adds Product To Cart
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:8080/api/cart/items
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQ1VTVE9NRVIiLCJ1c2VySWQiOjEsInN1YiI6ImN1c3RvbWVyMSIsImlhdCI6MTc2NDAxMzM4OSwiZXhwIjoxNzY0MDE1MTg5fQ.Gt_TZOCZL8f4mRTgF7U-mrEKGK97v78Np7CCpHf5-6I
+}
+
+body:json {
+  {
+    "productId":"2fdcf99c-36f8-481c-b4b5-f55caa28995d",
+    "quantity":1
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

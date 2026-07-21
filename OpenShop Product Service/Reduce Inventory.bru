@@ -1,0 +1,27 @@
+meta {
+  name: Reduce Inventory
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:8080/api/inventory/reduce
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiU0VMTEVSIiwic3ViIjoicHJvZHVjdF9zZWxsZXIiLCJpYXQiOjE3NjIzNjE5MjcsImV4cCI6ODEwNDc5NzE3MzkxMTM0NX0.ISbv7An6kTU6rz-I-ABmWlOfaKr7IRP2NGY-WwimNhc
+}
+
+body:json {
+  {
+    "productId":"be323101-a38b-4b3e-ab63-fe3be43b1ab2",
+    "quantity":"1"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

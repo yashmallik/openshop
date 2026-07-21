@@ -1,0 +1,30 @@
+meta {
+  name: Mock Payment
+  type: http
+  seq: 11
+}
+
+post {
+  url: http://localhost:8080/api/payments/process/04ac5a7c-5af7-435b-8e73-fa79b4c2c85f?success=true
+  body: none
+  auth: bearer
+}
+
+params:query {
+  success: true
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQ1VTVE9NRVIiLCJ1c2VySWQiOjIsInN1YiI6ImpvaG5fZG9lIiwiaWF0IjoxNzYzMDUwNzU4LCJleHAiOjMxNzM0OTEzNjU1NTM4MDB9.haJAYWmqEtBwf-eoQwt7DSTgSWroSXO-DefNvD-GHMw
+}
+
+body:json {
+  {
+    
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

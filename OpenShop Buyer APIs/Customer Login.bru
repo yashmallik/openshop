@@ -1,0 +1,23 @@
+meta {
+  name: Customer Login
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://192.168.49.2:30080/api/auth/login
+  body: json
+  auth: bearer
+}
+
+body:json {
+  {
+    "username":"customer1",
+    "password": "pwd"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

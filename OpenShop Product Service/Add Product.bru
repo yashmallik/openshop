@@ -1,0 +1,33 @@
+meta {
+  name: Add Product
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8080/api/products
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiU0VMTEVSIiwidXNlcklkIjoxLCJzdWIiOiJwcm9kdWN0X3NlbGxlciIsImlhdCI6MTc2MjUzODM1MSwiZXhwIjozMTcyNTY5MDMzNDg0ODAwfQ.9fjtjO7Z7t8L0BbDLbpQmXxoYrOHfl9MYF148eicGog
+}
+
+body:json {
+  {
+    "name": "iPhone 16",
+    "description": "Apple smartphone",
+    "category": "Electronics",
+    "price": 79999,
+    "currency": "INR",
+    "sku": "APL-IP16-001",
+    "sellerId":"2"
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

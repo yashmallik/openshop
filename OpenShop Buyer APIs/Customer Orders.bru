@@ -1,0 +1,31 @@
+meta {
+  name: Customer Orders
+  type: http
+  seq: 9
+}
+
+post {
+  url: http://localhost:8080/api/orders
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQ1VTVE9NRVIiLCJ1c2VySWQiOjEsInN1YiI6ImN1c3RvbWVyMSIsImlhdCI6MTc2MzkxNTk1NCwiZXhwIjoxNzYzOTE3NzU0fQ.1meFxcFVeuQFajHuAtvDDoTnWjNntLUe8CtSdYIccmY
+}
+
+body:json {
+  {
+    "shippingAddress": "123 Main Street, Apt 4B",
+    "city": "San Francisco",
+    "state": "California",
+    "zipCode": "94102",
+    "country": "United States",
+    "phoneNumber": "+1-415-555-0123"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

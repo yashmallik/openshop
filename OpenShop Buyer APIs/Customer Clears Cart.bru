@@ -1,0 +1,20 @@
+meta {
+  name: Customer Clears Cart
+  type: http
+  seq: 8
+}
+
+delete {
+  url: http://localhost:8080/api/cart/items
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQ1VTVE9NRVIiLCJ1c2VySWQiOjEsInN1YiI6ImN1c3RvbWVyMSIsImlhdCI6MTc2MzkxNTk1NCwiZXhwIjoxNzYzOTE3NzU0fQ.1meFxcFVeuQFajHuAtvDDoTnWjNntLUe8CtSdYIccmY
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
